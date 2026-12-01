@@ -40,7 +40,7 @@ dependencies {
     testImplementation("org.junit.jupiter:junit-jupiter-api")
     testImplementation("org.junit.jupiter:junit-jupiter-engine")
     testImplementation("org.mock-server:mockserver-netty:9.4.0")
-    testImplementation("org.awaitility:awaitility:4.3.0")
+    testImplementation("org.awaitility:awaitility:4.4.0")
     testImplementation("io.opentelemetry.proto:opentelemetry-proto:1.11.1-alpha")
     testImplementation("org.assertj:assertj-core:3.27.7")
 

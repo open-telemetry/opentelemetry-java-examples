@@ -15,7 +15,7 @@ java {
     }
 }
 
-var grpcVersion = "1.85.1"
+var grpcVersion = "1.86.0"
 var protobufVersion = "4.36.2"
 var protocVersion = protobufVersion
 
