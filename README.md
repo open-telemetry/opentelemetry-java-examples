@@ -56,6 +56,8 @@ To build the all of examples, run:
 - [Configuring the Logging Exporters](logging)
   - This module contains a fully functional example of configuring the
     OpenTelemetry SDK to use a logging exporter.
+- [Rate-limiting OTLP/HTTP exporter warnings](otlp-log-throttling)
+  - This module demonstrates using Log4j 2 to reduce repeated exporter warnings.
 - [Exporting application logs using JSON logging in Kubernetes](logging-k8s-stdout-otlp-json)
   - This module demonstrates how to export application logs using JSON logging
     in Kubernetes.
