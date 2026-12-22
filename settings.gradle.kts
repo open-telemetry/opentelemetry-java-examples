@@ -4,8 +4,8 @@ pluginManagement {
         id("com.gradleup.shadow") version "9.6.1"
         id("com.google.protobuf") version "0.10.1"
         id("org.gradle.toolchains.foojay-resolver-convention") version "1.0.0"
-        id("com.google.cloud.tools.jib") version "3.5.4"
-        id("com.gradle.develocity") version "4.6.1"
+        id("com.google.cloud.tools.jib") version "3.5.6"
+        id("com.gradle.develocity") version "4.6.2"
     }
 }
 
