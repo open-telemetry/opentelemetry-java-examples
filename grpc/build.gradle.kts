@@ -16,7 +16,7 @@ java {
 }
 
 var grpcVersion = "1.86.0"
-var protobufVersion = "4.36.2"
+var protobufVersion = "4.37.1"
 var protocVersion = protobufVersion
 
 dependencies {
