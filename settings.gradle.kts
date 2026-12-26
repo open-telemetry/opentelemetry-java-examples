@@ -76,6 +76,7 @@ include(
     ":opentelemetry-examples-metrics",
     ":opentelemetry-examples-micrometer-shim",
     ":opentelemetry-examples-otlp",
+    ":opentelemetry-examples-otlp-log-throttling",
     ":opentelemetry-examples-prometheus",
     ":opentelemetry-examples-sdk-usage",
     ":opentelemetry-examples-telemetry-testing",
